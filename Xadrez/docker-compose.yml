@@ -1,0 +1,6 @@
+services:
+  xadrez:
+    image: jonathanbarr0s/xadrez:latest
+    build:
+      context: .
+      dockerfile: Xadrez/Dockerfile
