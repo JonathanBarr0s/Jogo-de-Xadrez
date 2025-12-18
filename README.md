@@ -1,6 +1,8 @@
 ﻿<div align="right">
+
   ![.NET](https://img.shields.io/badge/.NET-6.0-blueviolet)
   ![Docker](https://img.shields.io/badge/docker-ready-blue)
+
 </div>
 
 <h1 align="center">Jogo de Xadrez de Comando ♟️ </h1>
