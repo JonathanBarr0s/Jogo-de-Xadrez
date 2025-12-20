@@ -11,6 +11,10 @@
 
 Este projeto consiste na implementação de um jogo de xadrez jogável através do console do Windows, desenvolvido em C#. O objetivo é criar uma versão simplificada do jogo de xadrez que permita dois jogadores competirem entre si diretamente no console, utilizando comandos de texto para mover as peças no tabuleiro.
 
+**🐳 Docker Image: https://hub.docker.com/r/jonathanbarr0s/xadrez**
+
+---
+
 <br>
 
 ## 1. Funcionalidades Principais
